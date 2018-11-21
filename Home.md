@@ -1,0 +1,13 @@
+Welcome to the internet_banking wiki!
+
+## 20/11/2018
+* Pesquisa scrum
+* Pesquisa produtos itaú
+* Criação do Product Backlog
+
+## 21/11/2018
+* Finalização do Product Backlog
+* Planejamento da sprint
+  * **Objetivo:** Criar aplicação com as tecnologias ASP.NET Core e Angular
+  * **Impedimentos:** Equipe com conhecimento técnico não homogêneo
+  * **Proposta:** Incluir estórias mais importantes e com baixo grau de complexidade
