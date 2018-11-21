@@ -11,4 +11,6 @@ Welcome to the internet_banking wiki!
   * **Objetivo:** Criar aplicação com as tecnologias ASP.NET Core e Angular
   * **Impedimentos:** Equipe com conhecimento técnico não homogêneo
   * **Proposta:** 
-      * Incluir estórias mais importantes e com baixo grau de complexidade, implementá-las com as tecnologias acima. Fazer curso no Lynda, orientações iniciais com membros mais experientes.
+      * Incluir estórias mais importantes e com baixo grau de complexidade
+      * Implementá-las com as tecnologias acima. 
+      * Fazer curso no Lynda, orientações iniciais com membros mais experientes.
