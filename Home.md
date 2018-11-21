@@ -16,3 +16,5 @@ Welcome to the internet_banking wiki!
       * Fazer curso no Lynda, orientações iniciais com membros mais experientes.
 
 ## 22/11/2018 - Reunião Diária
+* O que fiz ontem?
+* O que vou fazer hoje?
