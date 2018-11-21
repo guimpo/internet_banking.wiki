@@ -5,9 +5,10 @@ Welcome to the internet_banking wiki!
 * Pesquisa produtos itaú
 * Criação do Product Backlog
 
-## 21/11/2018
+## 21/11/2018 - Início da sprint
 * Finalização do Product Backlog
 * Planejamento da sprint
   * **Objetivo:** Criar aplicação com as tecnologias ASP.NET Core e Angular
   * **Impedimentos:** Equipe com conhecimento técnico não homogêneo
-  * **Proposta:** Incluir estórias mais importantes e com baixo grau de complexidade
+  * **Proposta:** 
+      * Incluir estórias mais importantes e com baixo grau de complexidade, implementá-las com as tecnologias acima. Fazer curso no Lynda, orientações iniciais com membros mais experientes.
