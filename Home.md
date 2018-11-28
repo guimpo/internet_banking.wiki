@@ -19,3 +19,5 @@ Welcome to the internet_banking wiki!
 * 9h - discord
 * O que fiz ontem?
 * O que vou fazer hoje?
+
+## 28/11/2018 - Revisão de sprint
