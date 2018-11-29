@@ -27,7 +27,7 @@ Welcome to the internet_banking wiki!
 ## 28/11/2018 - Revisão de sprint
 * 14h discord
 * O que devemos melhorar na próxima sprint?
-  * **Ajustar banco de dados (padronizar nomenclatura, ajustar restrições)
-  * **Dividir atividades de teste
-  * **Treinamento com git
+  * Ajustar banco de dados (padronizar nomenclatura, ajustar restrições)
+  * Dividir atividades de teste
+  * Treinamento com git
 * O que devemos manter na próxima sprint?
