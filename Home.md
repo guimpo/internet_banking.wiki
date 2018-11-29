@@ -20,4 +20,13 @@ Welcome to the internet_banking wiki!
 * O que fiz ontem?
 * O que vou fazer hoje?
 
+## 23/11/2018 - Reunião Diária
+
+## 26/11/2018 - Reunião Diária
+
+## 27/11/2018 - Reunião Diária
+
 ## 28/11/2018 - Revisão de sprint
+* 14h discord
+* O que devemos melhorar na próxima sprint?
+* O que devemos manter na próxima sprint?
